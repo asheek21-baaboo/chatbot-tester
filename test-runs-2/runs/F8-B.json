@@ -1,0 +1,38 @@
+{
+ "conv": "01a29dfe-f184-708a-a0b1-d1feae4ff655",
+ "session": "01a29dfe-f189-72f1-918a-6e6e4dd47eac",
+ "log": [
+  {
+   "cmd": "menu",
+   "arg": "f8:bb_d3:other_question",
+   "status": 201,
+   "body": {
+    "session_id": "01a29dfe-f189-72f1-918a-6e6e4dd47eac",
+    "conversation_id": "01a29dfe-f184-708a-a0b1-d1feae4ff655",
+    "flow_key": "f8",
+    "order_number": "bb_d3",
+    "current_node": "H3",
+    "entry_point": "help_menu",
+    "end_state": "agent",
+    "can_go_back": false,
+    "awaiting": null,
+    "answers": [],
+    "context": {
+     "ticket_number": "983975",
+     "order_status": null,
+     "has_return": null
+    },
+    "node": {
+     "type": "action",
+     "busy": true,
+     "action": "ticket",
+     "text": "Thanks! We'll get back to you by email within 24 hours. Your ticket ID: #983975",
+     "ended": true,
+     "end_state": "agent"
+    }
+   }
+  }
+ ],
+ "lang": "en",
+ "ended": true
+}

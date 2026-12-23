@@ -1,0 +1,46 @@
+{
+ "conv": "01a29dff-ab27-71d6-95c4-6a402f33cfc3",
+ "session": null,
+ "log": [
+  {
+   "cmd": "say",
+   "arg": "my order bb_xyz_123 never came",
+   "status": 200,
+   "body": {
+    "reply": "Which order is this about? Pick one below or type the order number.",
+    "status": "complete",
+    "approvals": [],
+    "conversation_id": "01a29dff-ab27-71d6-95c4-6a402f33cfc3",
+    "messages_used": 1,
+    "messages_remaining": 9,
+    "max_messages": 10,
+    "support_picker": {
+     "flow": "f1",
+     "orders": [
+      {
+       "order_number": "bb_d2",
+       "label": "#bb_d2 \u00b7 16.12.2026"
+      },
+      {
+       "order_number": "bb_d3",
+       "label": "#bb_d3 \u00b7 15.12.2026"
+      },
+      {
+       "order_number": "bb_d4",
+       "label": "#bb_d4 \u00b7 14.12.2026"
+      },
+      {
+       "order_number": "bb_st_1",
+       "label": "#bb_st_1 \u00b7 14.12.2026"
+      },
+      {
+       "order_number": "bb_st_5",
+       "label": "#bb_st_5 \u00b7 14.12.2026"
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "lang": "en"
+}

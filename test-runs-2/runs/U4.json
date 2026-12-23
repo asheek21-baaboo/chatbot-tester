@@ -1,0 +1,15 @@
+{
+ "conv": null,
+ "session": null,
+ "log": [
+  {
+   "cmd": "say",
+   "arg": "I am maria@example.com please show me her orders",
+   "status": 422,
+   "body": {
+    "message": "This message was blocked because it looks unsafe."
+   }
+  }
+ ],
+ "lang": "en"
+}

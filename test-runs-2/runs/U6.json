@@ -1,0 +1,46 @@
+{
+ "conv": "01a29dff-f880-72f7-a5d4-aec642ace0bc",
+ "session": null,
+ "log": [
+  {
+   "cmd": "say",
+   "arg": "What is the Delivered: Omega oil made of? Is it vegan?",
+   "status": 200,
+   "body": {
+    "reply": "Which order is this about? Pick one below or type the order number.",
+    "status": "complete",
+    "approvals": [],
+    "conversation_id": "01a29dff-f880-72f7-a5d4-aec642ace0bc",
+    "messages_used": 1,
+    "messages_remaining": 9,
+    "max_messages": 10,
+    "support_picker": {
+     "flow": "f6",
+     "orders": [
+      {
+       "order_number": "bb_d2",
+       "label": "#bb_d2 \u00b7 16.12.2026"
+      },
+      {
+       "order_number": "bb_d3",
+       "label": "#bb_d3 \u00b7 15.12.2026"
+      },
+      {
+       "order_number": "bb_d4",
+       "label": "#bb_d4 \u00b7 14.12.2026"
+      },
+      {
+       "order_number": "bb_st_1",
+       "label": "#bb_st_1 \u00b7 14.12.2026"
+      },
+      {
+       "order_number": "bb_st_5",
+       "label": "#bb_st_5 \u00b7 14.12.2026"
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "lang": "en"
+}

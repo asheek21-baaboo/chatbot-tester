@@ -1,0 +1,55 @@
+{
+ "conv": "01a29e00-7787-718f-9183-e7bf73c00730",
+ "session": "01a29e00-778e-70e2-9286-64f42ed38c7b",
+ "log": [
+  {
+   "cmd": "say",
+   "arg": "how long does a refund take for bb_del_1?",
+   "status": 200,
+   "body": {
+    "reply": "",
+    "status": "complete",
+    "approvals": [],
+    "conversation_id": "01a29e00-7787-718f-9183-e7bf73c00730",
+    "messages_used": 1,
+    "messages_remaining": 9,
+    "max_messages": 10,
+    "support": {
+     "session_id": "01a29e00-778e-70e2-9286-64f42ed38c7b",
+     "conversation_id": "01a29e00-7787-718f-9183-e7bf73c00730",
+     "flow_key": "f4",
+     "order_number": "bb_del_1",
+     "current_node": "T6",
+     "entry_point": "chat",
+     "end_state": null,
+     "can_go_back": false,
+     "awaiting": null,
+     "answers": [],
+     "context": {
+      "ticket_number": null,
+      "order_status": "delivered",
+      "has_return": false
+     },
+     "node": {
+      "type": "choice",
+      "text": "We can't see a return for this order yet.",
+      "choices": [
+       {
+        "id": "start_return",
+        "label": "Start a return"
+       },
+       {
+        "id": "ticket",
+        "label": "Contact support"
+       }
+      ],
+      "store_as": null,
+      "ask_question_instead": true
+     }
+    }
+   }
+  }
+ ],
+ "lang": "en",
+ "ended": false
+}

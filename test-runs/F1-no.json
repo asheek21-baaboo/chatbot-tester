@@ -1,0 +1,154 @@
+{
+ "conv": "01a29747-0658-7311-a5fb-f23b959b157d",
+ "session": "01a29747-0664-7006-92f2-8738d2c9cebb",
+ "log": [
+  {
+   "cmd": "menu",
+   "arg": "f1:bb_del_1:delivery_status",
+   "status": 201,
+   "body": {
+    "session_id": "01a29747-0664-7006-92f2-8738d2c9cebb",
+    "conversation_id": "01a29747-0658-7311-a5fb-f23b959b157d",
+    "flow_key": "f1",
+    "order_number": "bb_del_1",
+    "current_node": "D6",
+    "entry_point": "help_menu_status",
+    "end_state": null,
+    "can_go_back": false,
+    "awaiting": null,
+    "answers": [],
+    "context": {
+     "ticket_number": null,
+     "order_status": "delivered",
+     "has_return": false
+    },
+    "node": {
+     "type": "status",
+     "lead": null,
+     "text": "According to the carrier, your parcel was delivered on 13.12.2026. Have a quick look with your neighbours, in your mailbox or at your safe place \u2013 sometimes it hides there \ud83d\ude0a\n\n[Track your parcel with DHL](https://www.dhl.de/en/privatkunden/dhl-sendungsverfolgung.html?piececode=DEL_11)",
+     "variant": "delivered",
+     "order": {
+      "order_number": "bb_del_1",
+      "status": "delivered",
+      "order_date": "2026-12-08 10:00:00",
+      "created_at": "2026-12-08 10:00:00",
+      "shipping_date": "2026-12-09 11:00:00",
+      "shipping_country": "DE",
+      "country": "DE",
+      "expected_delivery_date": "2026-12-13 11:00:00",
+      "lse_shipping_window_start": "2026-12-09 11:00:00",
+      "lse_shipping_window_end": "2026-12-13 11:00:00",
+      "delivery_date": "2026-12-11 15:00:00",
+      "total": 19.9,
+      "currency": "EUR",
+      "open_item_ids": [],
+      "items": [
+       {
+        "id": null,
+        "name": "Delivered: Omega oil",
+        "sku": "DEL-1",
+        "quantity": 1,
+        "status": "delivered"
+       }
+      ],
+      "tracking": {
+       "status": "delivered",
+       "delivered_at": "2026-12-11 15:00:00",
+       "tracking_number": "DEL_11",
+       "tracking_url": "https://www.dhl.de/en/privatkunden/dhl-sendungsverfolgung.html?piececode=DEL_11",
+       "provider": "dhl",
+       "ok": true,
+       "delivered": true
+      },
+      "tracking_url": "https://www.dhl.de/en/privatkunden/dhl-sendungsverfolgung.html?piececode=DEL_11",
+      "has_return": false
+     },
+     "return": [],
+     "choices": [
+      {
+       "id": "check_again",
+       "label": "I'll check again"
+      },
+      {
+       "id": "no",
+       "label": "No, it didn't arrive"
+      }
+     ],
+     "ask_question_instead": true,
+     "self_service": false
+    }
+   }
+  },
+  {
+   "cmd": "choice",
+   "arg": "no",
+   "status": 200,
+   "body": {
+    "session_id": "01a29747-0664-7006-92f2-8738d2c9cebb",
+    "conversation_id": "01a29747-0658-7311-a5fb-f23b959b157d",
+    "flow_key": "f1",
+    "order_number": "bb_del_1",
+    "current_node": "D7",
+    "entry_point": "help_menu_status",
+    "end_state": null,
+    "can_go_back": true,
+    "awaiting": "shipment_research",
+    "answers": [],
+    "context": {
+     "ticket_number": null,
+     "order_status": "delivered",
+     "has_return": false
+    },
+    "node": {
+     "type": "choice",
+     "text": "[Open the missing-parcel form](https://zammadmiddelware.test/shipment-research/confirm/EUZrfNljTKtxWai1GdWGgPRPdtGAvLDfBNBVlmtQLdk)",
+     "choices": [
+      {
+       "id": "form_sent",
+       "label": "I've sent the form"
+      }
+     ],
+     "store_as": null,
+     "ask_question_instead": true,
+     "lead": "Please fill in our short form so we can look into it with the carrier. Once you've sent it, tap the button below."
+    }
+   }
+  },
+  {
+   "cmd": "choice",
+   "arg": "form_sent",
+   "status": 200,
+   "body": {
+    "session_id": "01a29747-0664-7006-92f2-8738d2c9cebb",
+    "conversation_id": "01a29747-0658-7311-a5fb-f23b959b157d",
+    "flow_key": "f1",
+    "order_number": "bb_del_1",
+    "current_node": "D7",
+    "entry_point": "help_menu_status",
+    "end_state": null,
+    "can_go_back": true,
+    "awaiting": "shipment_research",
+    "answers": [],
+    "context": {
+     "ticket_number": null,
+     "order_status": "delivered",
+     "has_return": false
+    },
+    "node": {
+     "type": "choice",
+     "text": "[Open the missing-parcel form](https://zammadmiddelware.test/shipment-research/confirm/EUZrfNljTKtxWai1GdWGgPRPdtGAvLDfBNBVlmtQLdk)",
+     "choices": [
+      {
+       "id": "form_sent",
+       "label": "I've sent the form"
+      }
+     ],
+     "store_as": null,
+     "ask_question_instead": true,
+     "lead": "We haven't received the form yet. Please send it and tap the button again.\n\nPlease fill in our short form so we can look into it with the carrier. Once you've sent it, tap the button below."
+    }
+   }
+  }
+ ],
+ "ended": false
+}

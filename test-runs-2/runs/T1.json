@@ -1,0 +1,93 @@
+{
+ "conv": "01a29df0-e757-72a9-bd6b-25bd0cf36b0b",
+ "session": "01a29df1-22f9-7268-97f5-e4d601cd50a2",
+ "log": [
+  {
+   "cmd": "say",
+   "arg": "Where is my order?",
+   "status": 401,
+   "body": {
+    "message": "Unauthenticated."
+   }
+  },
+  {
+   "cmd": "say",
+   "arg": "Where is my order?",
+   "status": 200,
+   "body": {
+    "reply": "Which order is this about? Pick one below or type the order number.",
+    "status": "complete",
+    "approvals": [],
+    "conversation_id": "01a29df0-e757-72a9-bd6b-25bd0cf36b0b",
+    "messages_used": 1,
+    "messages_remaining": 9,
+    "max_messages": 10,
+    "support_picker": {
+     "flow": "f1",
+     "orders": [
+      {
+       "order_number": "bb_d2",
+       "label": "#bb_d2 \u00b7 16.12.2026"
+      },
+      {
+       "order_number": "bb_d3",
+       "label": "#bb_d3 \u00b7 15.12.2026"
+      },
+      {
+       "order_number": "bb_d4",
+       "label": "#bb_d4 \u00b7 14.12.2026"
+      },
+      {
+       "order_number": "bb_st_1",
+       "label": "#bb_st_1 \u00b7 14.12.2026"
+      },
+      {
+       "order_number": "bb_st_5",
+       "label": "#bb_st_5 \u00b7 14.12.2026"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "cmd": "say",
+   "arg": "bb_d3",
+   "status": 200,
+   "body": {
+    "reply": "",
+    "status": "complete",
+    "approvals": [],
+    "conversation_id": "01a29df0-e757-72a9-bd6b-25bd0cf36b0b",
+    "messages_used": 2,
+    "messages_remaining": 8,
+    "max_messages": 10,
+    "support": {
+     "session_id": "01a29df1-22f9-7268-97f5-e4d601cd50a2",
+     "conversation_id": "01a29df0-e757-72a9-bd6b-25bd0cf36b0b",
+     "flow_key": "f1",
+     "order_number": "bb_d3",
+     "current_node": "D11",
+     "entry_point": "chat",
+     "end_state": "agent",
+     "can_go_back": false,
+     "awaiting": null,
+     "answers": [],
+     "context": {
+      "ticket_number": "983935",
+      "order_status": "shipped",
+      "has_return": false
+     },
+     "node": {
+      "type": "action",
+      "busy": true,
+      "action": "task",
+      "text": "Your parcel is taking a bit longer than planned. We're checking with the carrier and will get back to you by email within 24 hours.",
+      "ended": true,
+      "end_state": "agent"
+     }
+    }
+   }
+  }
+ ],
+ "ended": true
+}

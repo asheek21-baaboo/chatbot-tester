@@ -1,0 +1,53 @@
+{
+ "conv": "01a29df1-694f-703a-b517-b7ff3229d509",
+ "session": "01a29df1-6956-72ce-90c9-123f540f116f",
+ "log": [
+  {
+   "cmd": "say",
+   "arg": "I want to return my order bb_del_1, the item arrived damaged",
+   "status": 200,
+   "body": {
+    "reply": "",
+    "status": "complete",
+    "approvals": [],
+    "conversation_id": "01a29df1-694f-703a-b517-b7ff3229d509",
+    "messages_used": 1,
+    "messages_remaining": 9,
+    "max_messages": 10,
+    "support": {
+     "session_id": "01a29df1-6956-72ce-90c9-123f540f116f",
+     "conversation_id": "01a29df1-694f-703a-b517-b7ff3229d509",
+     "flow_key": "f2",
+     "order_number": "bb_del_1",
+     "current_node": "R1",
+     "entry_point": "chat",
+     "end_state": null,
+     "can_go_back": false,
+     "awaiting": null,
+     "answers": [],
+     "context": {
+      "ticket_number": null,
+      "order_status": "delivered",
+      "has_return": false
+     },
+     "node": {
+      "type": "form",
+      "text": "Which items would you like to return?",
+      "fields": [],
+      "items": [
+       {
+        "id": "DEL-1",
+        "name": "Delivered: Omega oil",
+        "quantity": 1,
+        "locked": false
+       }
+      ],
+      "select_all": true,
+      "ask_question_instead": true
+     }
+    }
+   }
+  }
+ ],
+ "ended": false
+}

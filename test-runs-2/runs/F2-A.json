@@ -1,0 +1,206 @@
+{
+ "conv": "01a29df9-de68-7007-ae40-fb6183d2bfbe",
+ "session": "01a29df9-de6e-71b5-8a54-1f892a456eb8",
+ "log": [
+  {
+   "cmd": "menu",
+   "arg": "f2:bb_del_1:return",
+   "status": 201,
+   "body": {
+    "session_id": "01a29df9-de6e-71b5-8a54-1f892a456eb8",
+    "conversation_id": "01a29df9-de68-7007-ae40-fb6183d2bfbe",
+    "flow_key": "f2",
+    "order_number": "bb_del_1",
+    "current_node": "R1",
+    "entry_point": "help_menu",
+    "end_state": null,
+    "can_go_back": false,
+    "awaiting": null,
+    "answers": [],
+    "context": {
+     "ticket_number": null,
+     "order_status": "delivered",
+     "has_return": false
+    },
+    "node": {
+     "type": "form",
+     "text": "Which items would you like to return?",
+     "fields": [],
+     "items": [
+      {
+       "id": "DEL-1",
+       "name": "Delivered: Omega oil",
+       "quantity": 1,
+       "locked": false
+      }
+     ],
+     "select_all": true,
+     "ask_question_instead": true
+    }
+   }
+  },
+  {
+   "cmd": "adv",
+   "arg": "{\"items\":[{\"id\":\"DEL-1\",\"quantity\":1}]}",
+   "status": 200,
+   "body": {
+    "session_id": "01a29df9-de6e-71b5-8a54-1f892a456eb8",
+    "conversation_id": "01a29df9-de68-7007-ae40-fb6183d2bfbe",
+    "flow_key": "f2",
+    "order_number": "bb_del_1",
+    "current_node": "R2",
+    "entry_point": "help_menu",
+    "end_state": null,
+    "can_go_back": true,
+    "awaiting": null,
+    "answers": {
+     "items": [
+      {
+       "id": "DEL-1",
+       "name": "Delivered: Omega oil",
+       "quantity": 1
+      }
+     ]
+    },
+    "context": {
+     "ticket_number": null,
+     "order_status": "delivered",
+     "has_return": false
+    },
+    "node": {
+     "type": "choice",
+     "text": "What's wrong with the item?",
+     "choices": [
+      {
+       "id": "damaged",
+       "label": "Damaged"
+      },
+      {
+       "id": "not_as_expected",
+       "label": "Not as expected"
+      },
+      {
+       "id": "doesnt_work",
+       "label": "Doesn't work"
+      },
+      {
+       "id": "without_reason",
+       "label": "Return without reason"
+      }
+     ],
+     "store_as": "reason",
+     "ask_question_instead": true,
+     "per_item": true,
+     "items": [
+      {
+       "id": "DEL-1",
+       "name": "Delivered: Omega oil"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "cmd": "choice",
+   "arg": "damaged",
+   "status": 200,
+   "body": {
+    "session_id": "01a29df9-de6e-71b5-8a54-1f892a456eb8",
+    "conversation_id": "01a29df9-de68-7007-ae40-fb6183d2bfbe",
+    "flow_key": "f2",
+    "order_number": "bb_del_1",
+    "current_node": "R3",
+    "entry_point": "help_menu",
+    "end_state": null,
+    "can_go_back": true,
+    "awaiting": null,
+    "answers": {
+     "items": [
+      {
+       "id": "DEL-1",
+       "name": "Delivered: Omega oil",
+       "quantity": 1,
+       "reason": "damaged",
+       "details": "photos"
+      }
+     ],
+     "reason": "damaged"
+    },
+    "context": {
+     "ticket_number": null,
+     "order_status": "delivered",
+     "has_return": false
+    },
+    "node": {
+     "type": "upload",
+     "per_item": true,
+     "text": "Please upload 1\u20133 photos of the damage.",
+     "items": [
+      {
+       "id": "DEL-1",
+       "name": "Delivered: Omega oil",
+       "needs": "photos"
+      }
+     ],
+     "sealed_question": "Is it still sealed in the original packaging? \ud83d\udce6",
+     "sealed_yes": "Yes, still sealed",
+     "sealed_no": "No, it's open",
+     "note_label": "Note (optional)",
+     "min": 1,
+     "max": 3,
+     "ask_question_instead": true
+    }
+   }
+  },
+  {
+   "cmd": "photo",
+   "arg": "DEL-1",
+   "status": 200,
+   "body": {
+    "session_id": "01a29df9-de6e-71b5-8a54-1f892a456eb8",
+    "conversation_id": "01a29df9-de68-7007-ae40-fb6183d2bfbe",
+    "flow_key": "f2",
+    "order_number": "bb_del_1",
+    "current_node": "R5a",
+    "entry_point": "help_menu",
+    "end_state": "agent_approved",
+    "can_go_back": true,
+    "awaiting": null,
+    "answers": {
+     "items": [
+      {
+       "id": "DEL-1",
+       "name": "Delivered: Omega oil",
+       "reason": "damaged",
+       "details": "photos",
+       "quantity": 1,
+       "photos": [
+        "clean/01a29df9-de6e-71b5-8a54-1f892a456eb8/1c9f421b-8b30-43d4-bed0-a0ad260d3764.jpg"
+       ]
+      }
+     ],
+     "reason": "damaged",
+     "photos": [
+      "clean/01a29df9-de6e-71b5-8a54-1f892a456eb8/1c9f421b-8b30-43d4-bed0-a0ad260d3764.jpg"
+     ],
+     "has_photos": true
+    },
+    "context": {
+     "ticket_number": "983966",
+     "order_status": "delivered",
+     "has_return": false
+    },
+    "node": {
+     "type": "message",
+     "text": "Thanks! We'll get back to you by email within 24 hours. Your ticket ID: #983966",
+     "ask_question_instead": false,
+     "can_continue": true,
+     "ended": true,
+     "end_state": "agent_approved"
+    }
+   }
+  }
+ ],
+ "lang": "en",
+ "ended": true
+}

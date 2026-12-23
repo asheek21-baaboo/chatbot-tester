@@ -1,0 +1,161 @@
+{
+ "conv": "01a29e02-4016-73f8-ab79-ae19255a8113",
+ "session": null,
+ "log": [
+  {
+   "cmd": "say",
+   "arg": "I want to return bb_del_2",
+   "status": 200,
+   "body": {
+    "reply": "",
+    "status": "complete",
+    "approvals": [],
+    "conversation_id": "01a29e02-4016-73f8-ab79-ae19255a8113",
+    "messages_used": 1,
+    "messages_remaining": 9,
+    "max_messages": 10,
+    "support": {
+     "session_id": "01a29e02-4020-730e-8e38-c5c230f5d07a",
+     "conversation_id": "01a29e02-4016-73f8-ab79-ae19255a8113",
+     "flow_key": "f2",
+     "order_number": "bb_del_2",
+     "current_node": "R1",
+     "entry_point": "chat",
+     "end_state": null,
+     "can_go_back": false,
+     "awaiting": null,
+     "answers": [],
+     "context": {
+      "ticket_number": null,
+      "order_status": "delivered",
+      "has_return": false
+     },
+     "node": {
+      "type": "form",
+      "text": "Welche Artikel m\u00f6chtest du zur\u00fcckschicken?",
+      "fields": [],
+      "items": [
+       {
+        "id": "DEL-2A",
+        "name": "Delivered: Vitamin D",
+        "quantity": 2,
+        "locked": false
+       },
+       {
+        "id": "DEL-2B",
+        "name": "Delivered: Magnesium",
+        "quantity": 1,
+        "locked": false
+       }
+      ],
+      "select_all": true,
+      "ask_question_instead": true
+     }
+    }
+   }
+  },
+  {
+   "cmd": "adv",
+   "arg": "{\"items\":[{\"id\":\"DEL-2A\",\"quantity\":1}]}",
+   "status": 200,
+   "body": {
+    "session_id": "01a29e02-4020-730e-8e38-c5c230f5d07a",
+    "conversation_id": "01a29e02-4016-73f8-ab79-ae19255a8113",
+    "flow_key": "f2",
+    "order_number": "bb_del_2",
+    "current_node": "R2",
+    "entry_point": "chat",
+    "end_state": null,
+    "can_go_back": true,
+    "awaiting": null,
+    "answers": {
+     "items": [
+      {
+       "id": "DEL-2A",
+       "name": "Delivered: Vitamin D",
+       "quantity": 1
+      }
+     ]
+    },
+    "context": {
+     "ticket_number": null,
+     "order_status": "delivered",
+     "has_return": false
+    },
+    "node": {
+     "type": "choice",
+     "text": "Was ist los mit dem Artikel?",
+     "choices": [
+      {
+       "id": "damaged",
+       "label": "Besch\u00e4digt"
+      },
+      {
+       "id": "not_as_expected",
+       "label": "Nicht wie erwartet"
+      },
+      {
+       "id": "doesnt_work",
+       "label": "Funktioniert nicht"
+      },
+      {
+       "id": "without_reason",
+       "label": "Ohne Grund zur\u00fcckschicken"
+      }
+     ],
+     "store_as": "reason",
+     "ask_question_instead": true,
+     "per_item": true,
+     "items": [
+      {
+       "id": "DEL-2A",
+       "name": "Delivered: Vitamin D"
+      }
+     ],
+     "preselected": "without_reason"
+    }
+   }
+  },
+  {
+   "cmd": "say",
+   "arg": "it is broken",
+   "status": 200,
+   "body": {
+    "reply": "Um welche Bestellung geht es? W\u00e4hle unten eine aus oder schreib die Bestellnummer.",
+    "status": "complete",
+    "approvals": [],
+    "conversation_id": "01a29e02-4016-73f8-ab79-ae19255a8113",
+    "messages_used": 2,
+    "messages_remaining": 8,
+    "max_messages": 10,
+    "support_picker": {
+     "flow": "f2",
+     "orders": [
+      {
+       "order_number": "bb_d2",
+       "label": "#bb_d2 \u00b7 16.12.2026"
+      },
+      {
+       "order_number": "bb_d3",
+       "label": "#bb_d3 \u00b7 15.12.2026"
+      },
+      {
+       "order_number": "bb_d4",
+       "label": "#bb_d4 \u00b7 14.12.2026"
+      },
+      {
+       "order_number": "bb_st_1",
+       "label": "#bb_st_1 \u00b7 14.12.2026"
+      },
+      {
+       "order_number": "bb_st_5",
+       "label": "#bb_st_5 \u00b7 14.12.2026"
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "lang": "en",
+ "ended": false
+}

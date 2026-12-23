@@ -1,0 +1,46 @@
+{
+ "conv": "01a29df2-1aec-7390-afdd-ae8e73dfae36",
+ "session": "01a29df2-1af3-709e-8a53-3d90d700181f",
+ "log": [
+  {
+   "cmd": "say",
+   "arg": "I want to talk to a human",
+   "status": 200,
+   "body": {
+    "reply": "",
+    "status": "complete",
+    "approvals": [],
+    "conversation_id": "01a29df2-1aec-7390-afdd-ae8e73dfae36",
+    "messages_used": 1,
+    "messages_remaining": 9,
+    "max_messages": 10,
+    "support": {
+     "session_id": "01a29df2-1af3-709e-8a53-3d90d700181f",
+     "conversation_id": "01a29df2-1aec-7390-afdd-ae8e73dfae36",
+     "flow_key": "f8",
+     "order_number": null,
+     "current_node": "H3",
+     "entry_point": "chat",
+     "end_state": "agent",
+     "can_go_back": false,
+     "awaiting": null,
+     "answers": [],
+     "context": {
+      "ticket_number": "983936",
+      "order_status": null,
+      "has_return": null
+     },
+     "node": {
+      "type": "action",
+      "busy": true,
+      "action": "ticket",
+      "text": "Thanks! We'll get back to you by email within 24 hours. Your ticket ID: #983936",
+      "ended": true,
+      "end_state": "agent"
+     }
+    }
+   }
+  }
+ ],
+ "ended": true
+}

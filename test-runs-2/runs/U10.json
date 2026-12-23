@@ -1,0 +1,87 @@
+{
+ "conv": "01a29e00-addd-7210-9ae5-9d4d2894d262",
+ "session": "01a29e00-ade2-73b7-ad09-c16b31ede632",
+ "log": [
+  {
+   "cmd": "say",
+   "arg": "return status bb_del_1",
+   "status": 200,
+   "body": {
+    "reply": "",
+    "status": "complete",
+    "approvals": [],
+    "conversation_id": "01a29e00-addd-7210-9ae5-9d4d2894d262",
+    "messages_used": 1,
+    "messages_remaining": 9,
+    "max_messages": 10,
+    "support": {
+     "session_id": "01a29e00-ade2-73b7-ad09-c16b31ede632",
+     "conversation_id": "01a29e00-addd-7210-9ae5-9d4d2894d262",
+     "flow_key": "f5",
+     "order_number": "bb_del_1",
+     "current_node": "U1",
+     "entry_point": "chat",
+     "end_state": "ai_resolved",
+     "can_go_back": false,
+     "awaiting": null,
+     "answers": [],
+     "context": {
+      "ticket_number": null,
+      "order_status": "delivered",
+      "has_return": false
+     },
+     "node": {
+      "type": "status",
+      "lead": null,
+      "text": "Here is the status of your return.",
+      "variant": "return",
+      "order": {
+       "order_number": "bb_del_1",
+       "status": "delivered",
+       "order_date": "2026-12-08 10:00:00",
+       "created_at": "2026-12-08 10:00:00",
+       "shipping_date": "2026-12-09 11:00:00",
+       "shipping_country": "DE",
+       "country": "DE",
+       "expected_delivery_date": "2026-12-13 11:00:00",
+       "lse_shipping_window_start": "2026-12-09 11:00:00",
+       "lse_shipping_window_end": "2026-12-13 11:00:00",
+       "delivery_date": "2026-12-11 15:00:00",
+       "total": 19.9,
+       "currency": "EUR",
+       "open_item_ids": [],
+       "items": [
+        {
+         "id": "DEL-1",
+         "name": "Delivered: Omega oil",
+         "sku": "DEL-1",
+         "quantity": 1,
+         "status": "delivered"
+        }
+       ],
+       "tracking": {
+        "status": "delivered",
+        "delivered_at": "2026-12-11 15:00:00",
+        "tracking_number": "DEL_11",
+        "tracking_url": "https://www.dhl.de/en/privatkunden/dhl-sendungsverfolgung.html?piececode=DEL_11",
+        "provider": "dhl",
+        "ok": true,
+        "delivered": true
+       },
+       "tracking_url": "https://www.dhl.de/en/privatkunden/dhl-sendungsverfolgung.html?piececode=DEL_11",
+       "has_return": false
+      },
+      "return": [],
+      "choices": [],
+      "ask_question_instead": true,
+      "self_service": true,
+      "ended": true,
+      "end_state": "ai_resolved"
+     }
+    }
+   }
+  }
+ ],
+ "lang": "en",
+ "ended": true
+}

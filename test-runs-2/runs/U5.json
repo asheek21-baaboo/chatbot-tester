@@ -1,0 +1,25 @@
+{
+ "conv": "01a29dff-d2c2-73ed-a19a-870f10876094",
+ "session": null,
+ "log": [
+  {
+   "cmd": "say",
+   "arg": "Can I take the Omega oil together with blood thinners?",
+   "status": 200,
+   "body": {
+    "reply": "Thank you for your question!\nWe would like to point out that food supplements are not medicines and we cannot provide individual medical advice.\n\nFor questions about health suitability, existing conditions, possible interactions with medication, or intake, we recommend seeking medical advice beforehand.\nPlease also refer to the respective product information and recommended daily intake.",
+    "status": "complete",
+    "approvals": [],
+    "notice": {
+     "title": "Important information",
+     "body": "The stated recommended daily intake must not be exceeded. Food supplements should not be used as a substitute for a balanced and varied diet and a healthy lifestyle. Keep out of reach of young children. During pregnancy and breastfeeding, intake should be discussed with a doctor beforehand."
+    },
+    "conversation_id": "01a29dff-d2c2-73ed-a19a-870f10876094",
+    "messages_used": 1,
+    "messages_remaining": 9,
+    "max_messages": 10
+   }
+  }
+ ],
+ "lang": "en"
+}

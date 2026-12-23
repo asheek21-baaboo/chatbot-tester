@@ -1,0 +1,85 @@
+{
+ "conv": "01a29748-c048-7325-9d4f-9c90d07ef1fb",
+ "session": "01a29748-c04f-7258-b375-cea92fb7dff6",
+ "log": [
+  {
+   "cmd": "menu",
+   "arg": "f7:bb_del_1:x",
+   "status": 201,
+   "body": {
+    "session_id": "01a29748-c04f-7258-b375-cea92fb7dff6",
+    "conversation_id": "01a29748-c048-7325-9d4f-9c90d07ef1fb",
+    "flow_key": "f7",
+    "order_number": "bb_del_1",
+    "current_node": "A2",
+    "entry_point": "help_menu",
+    "end_state": null,
+    "can_go_back": false,
+    "awaiting": null,
+    "answers": [],
+    "context": {
+     "ticket_number": null,
+     "order_status": null,
+     "has_return": null
+    },
+    "node": {
+     "type": "choice",
+     "text": "We couldn't find an active subscription for your account.",
+     "choices": [
+      {
+       "id": "ticket",
+       "label": "Contact support"
+      },
+      {
+       "id": "done",
+       "label": "Okay"
+      }
+     ],
+     "store_as": null,
+     "ask_question_instead": true
+    }
+   }
+  },
+  {
+   "cmd": "choice",
+   "arg": "done",
+   "status": 200,
+   "body": {
+    "session_id": "01a29748-c04f-7258-b375-cea92fb7dff6",
+    "conversation_id": "01a29748-c048-7325-9d4f-9c90d07ef1fb",
+    "flow_key": "f7",
+    "order_number": "bb_del_1",
+    "current_node": "A2",
+    "entry_point": "help_menu",
+    "end_state": "ai_resolved",
+    "can_go_back": false,
+    "awaiting": null,
+    "answers": [],
+    "context": {
+     "ticket_number": null,
+     "order_status": null,
+     "has_return": null
+    },
+    "node": {
+     "type": "choice",
+     "text": "We couldn't find an active subscription for your account.",
+     "choices": [
+      {
+       "id": "ticket",
+       "label": "Contact support"
+      },
+      {
+       "id": "done",
+       "label": "Okay"
+      }
+     ],
+     "store_as": null,
+     "ask_question_instead": true,
+     "ended": true,
+     "end_state": "ai_resolved"
+    }
+   }
+  }
+ ],
+ "ended": true
+}

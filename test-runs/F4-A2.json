@@ -1,0 +1,75 @@
+{
+ "conv": "01a2974b-ed69-72d8-a476-a7a1a7635c6f",
+ "session": "01a2974b-ed72-73db-b332-a5a97eb88f51",
+ "log": [
+  {
+   "cmd": "menu",
+   "arg": "f4:bb_del_2:x",
+   "status": 201,
+   "body": {
+    "session_id": "01a2974b-ed72-73db-b332-a5a97eb88f51",
+    "conversation_id": "01a2974b-ed69-72d8-a476-a7a1a7635c6f",
+    "flow_key": "f4",
+    "order_number": "bb_del_2",
+    "current_node": "T6",
+    "entry_point": "help_menu",
+    "end_state": null,
+    "can_go_back": false,
+    "awaiting": null,
+    "answers": [],
+    "context": {
+     "ticket_number": null,
+     "order_status": "delivered",
+     "has_return": false
+    },
+    "node": {
+     "type": "choice",
+     "text": "We can't see a return for this order yet.",
+     "choices": [
+      {
+       "id": "start_return",
+       "label": "Start a return"
+      },
+      {
+       "id": "ticket",
+       "label": "Contact support"
+      }
+     ],
+     "store_as": null,
+     "ask_question_instead": true
+    }
+   }
+  },
+  {
+   "cmd": "choice",
+   "arg": "ticket",
+   "status": 200,
+   "body": {
+    "session_id": "01a2974b-ed72-73db-b332-a5a97eb88f51",
+    "conversation_id": "01a2974b-ed69-72d8-a476-a7a1a7635c6f",
+    "flow_key": "f4",
+    "order_number": "bb_del_2",
+    "current_node": "T5",
+    "entry_point": "help_menu",
+    "end_state": "agent",
+    "can_go_back": true,
+    "awaiting": null,
+    "answers": [],
+    "context": {
+     "ticket_number": "983833",
+     "order_status": "delivered",
+     "has_return": false
+    },
+    "node": {
+     "type": "action",
+     "busy": true,
+     "action": "ticket",
+     "text": "Thanks! We'll get back to you by email within 24 hours. Your ticket ID: #983833",
+     "ended": true,
+     "end_state": "agent"
+    }
+   }
+  }
+ ],
+ "ended": true
+}

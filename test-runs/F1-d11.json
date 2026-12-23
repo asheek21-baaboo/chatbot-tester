@@ -1,0 +1,37 @@
+{
+ "conv": "01a29744-b01b-71c6-97a3-45158003a125",
+ "session": "01a29744-b023-720c-9a01-1aaf63efbb3c",
+ "log": [
+  {
+   "cmd": "menu",
+   "arg": "f1:bb_d11:delivery_status",
+   "status": 201,
+   "body": {
+    "session_id": "01a29744-b023-720c-9a01-1aaf63efbb3c",
+    "conversation_id": "01a29744-b01b-71c6-97a3-45158003a125",
+    "flow_key": "f1",
+    "order_number": "bb_d11",
+    "current_node": "D12_agent",
+    "entry_point": "help_menu_status",
+    "end_state": "agent",
+    "can_go_back": false,
+    "awaiting": null,
+    "answers": [],
+    "context": {
+     "ticket_number": "983812",
+     "order_status": "shipped",
+     "has_return": false
+    },
+    "node": {
+     "type": "message",
+     "text": "Thanks! We'll take a look and get back to you by email within 24 hours. Your ticket ID: #983812",
+     "ask_question_instead": false,
+     "can_continue": true,
+     "ended": true,
+     "end_state": "agent"
+    }
+   }
+  }
+ ],
+ "ended": true
+}

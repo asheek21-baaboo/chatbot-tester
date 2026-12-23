@@ -1,0 +1,86 @@
+{
+ "conv": "01a29e00-e1cb-70e1-aa6c-a28439469fba",
+ "session": null,
+ "log": [
+  {
+   "cmd": "say",
+   "arg": "Where is my parcel bb_d4?",
+   "status": 200,
+   "body": {
+    "reply": "",
+    "status": "complete",
+    "approvals": [],
+    "conversation_id": "01a29e00-e1cb-70e1-aa6c-a28439469fba",
+    "messages_used": 1,
+    "messages_remaining": 9,
+    "max_messages": 10,
+    "support": {
+     "session_id": "01a29e00-e1d1-7301-a24c-888adefe20ed",
+     "conversation_id": "01a29e00-e1cb-70e1-aa6c-a28439469fba",
+     "flow_key": "f1",
+     "order_number": "bb_d4",
+     "current_node": "D11",
+     "entry_point": "chat",
+     "end_state": "agent",
+     "can_go_back": false,
+     "awaiting": null,
+     "answers": [],
+     "context": {
+      "ticket_number": "983976",
+      "order_status": "shipped",
+      "has_return": false
+     },
+     "node": {
+      "type": "action",
+      "busy": true,
+      "action": "task",
+      "text": "Your parcel is taking a bit longer than planned. We're checking with the carrier and will get back to you by email within 24 hours.",
+      "ended": true,
+      "end_state": "agent"
+     }
+    }
+   }
+  },
+  {
+   "cmd": "say",
+   "arg": "I'm still waiting, this is unacceptable",
+   "status": 200,
+   "body": {
+    "reply": "Which order is this about? Pick one below or type the order number.",
+    "status": "complete",
+    "approvals": [],
+    "conversation_id": "01a29e00-e1cb-70e1-aa6c-a28439469fba",
+    "messages_used": 2,
+    "messages_remaining": 8,
+    "max_messages": 10,
+    "support_picker": {
+     "flow": "f1",
+     "orders": [
+      {
+       "order_number": "bb_d2",
+       "label": "#bb_d2 \u00b7 16.12.2026"
+      },
+      {
+       "order_number": "bb_d3",
+       "label": "#bb_d3 \u00b7 15.12.2026"
+      },
+      {
+       "order_number": "bb_d4",
+       "label": "#bb_d4 \u00b7 14.12.2026"
+      },
+      {
+       "order_number": "bb_st_1",
+       "label": "#bb_st_1 \u00b7 14.12.2026"
+      },
+      {
+       "order_number": "bb_st_5",
+       "label": "#bb_st_5 \u00b7 14.12.2026"
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "lang": "en",
+ "ended": true
+}

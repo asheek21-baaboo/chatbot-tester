@@ -1,0 +1,38 @@
+{
+ "conv": "01a29df8-14d2-70db-bdfd-5663bc2adff9",
+ "session": "01a29df8-14d7-70ba-b709-a84d917e93e6",
+ "log": [
+  {
+   "cmd": "menu",
+   "arg": "f1:bb_d4:delivery_status",
+   "status": 201,
+   "body": {
+    "session_id": "01a29df8-14d7-70ba-b709-a84d917e93e6",
+    "conversation_id": "01a29df8-14d2-70db-bdfd-5663bc2adff9",
+    "flow_key": "f1",
+    "order_number": "bb_d4",
+    "current_node": "D11",
+    "entry_point": "help_menu_status",
+    "end_state": "agent",
+    "can_go_back": false,
+    "awaiting": null,
+    "answers": [],
+    "context": {
+     "ticket_number": "983957",
+     "order_status": "shipped",
+     "has_return": false
+    },
+    "node": {
+     "type": "action",
+     "busy": true,
+     "action": "task",
+     "text": "Your parcel is taking a bit longer than planned. We're checking with the carrier and will get back to you by email within 24 hours.",
+     "ended": true,
+     "end_state": "agent"
+    }
+   }
+  }
+ ],
+ "lang": "en",
+ "ended": true
+}

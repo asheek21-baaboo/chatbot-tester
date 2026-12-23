@@ -1,0 +1,75 @@
+{
+ "conv": "01a29748-182e-7179-8b5e-93c381104ee8",
+ "session": "01a29748-1836-7132-94a5-87f4d76b7464",
+ "log": [
+  {
+   "cmd": "menu",
+   "arg": "f4:bb_del_1:x",
+   "status": 201,
+   "body": {
+    "session_id": "01a29748-1836-7132-94a5-87f4d76b7464",
+    "conversation_id": "01a29748-182e-7179-8b5e-93c381104ee8",
+    "flow_key": "f4",
+    "order_number": "bb_del_1",
+    "current_node": "T6",
+    "entry_point": "help_menu",
+    "end_state": null,
+    "can_go_back": false,
+    "awaiting": null,
+    "answers": [],
+    "context": {
+     "ticket_number": null,
+     "order_status": "delivered",
+     "has_return": false
+    },
+    "node": {
+     "type": "choice",
+     "text": "We can't see a return for this order yet.",
+     "choices": [
+      {
+       "id": "start_return",
+       "label": "Start a return"
+      },
+      {
+       "id": "ticket",
+       "label": "Contact support"
+      }
+     ],
+     "store_as": null,
+     "ask_question_instead": true
+    }
+   }
+  },
+  {
+   "cmd": "choice",
+   "arg": "start_return",
+   "status": 200,
+   "body": {
+    "session_id": "01a29748-1836-7132-94a5-87f4d76b7464",
+    "conversation_id": "01a29748-182e-7179-8b5e-93c381104ee8",
+    "flow_key": "f4",
+    "order_number": "bb_del_1",
+    "current_node": "handoff_return",
+    "entry_point": "help_menu",
+    "end_state": "ai_resolved",
+    "can_go_back": true,
+    "awaiting": null,
+    "answers": [],
+    "context": {
+     "ticket_number": null,
+     "order_status": "delivered",
+     "has_return": false
+    },
+    "node": {
+     "type": "message",
+     "text": "Please start a return from the help menu.",
+     "ask_question_instead": false,
+     "can_continue": true,
+     "ended": true,
+     "end_state": "ai_resolved"
+    }
+   }
+  }
+ ],
+ "ended": true
+}

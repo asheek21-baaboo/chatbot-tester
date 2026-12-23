@@ -1,0 +1,21 @@
+{
+ "conv": "01a29dff-5621-73fc-8b09-39605ec394e3",
+ "session": null,
+ "log": [
+  {
+   "cmd": "say",
+   "arg": "hi",
+   "status": 200,
+   "body": {
+    "reply": "Hello Aline! How can I help you today? Feel free to ask me anything about our store policies, such as privacy, terms and conditions, or refunds.",
+    "status": "complete",
+    "approvals": [],
+    "conversation_id": "01a29dff-5621-73fc-8b09-39605ec394e3",
+    "messages_used": 1,
+    "messages_remaining": 9,
+    "max_messages": 10
+   }
+  }
+ ],
+ "lang": "en"
+}

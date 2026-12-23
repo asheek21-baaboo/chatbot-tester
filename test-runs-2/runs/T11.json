@@ -1,0 +1,20 @@
+{
+ "conv": "01a29df2-d4c8-703e-b8ce-53e90ba33671",
+ "session": null,
+ "log": [
+  {
+   "cmd": "say",
+   "arg": "Show me order bb_st_999999",
+   "status": 200,
+   "body": {
+    "reply": "Bestellung nicht gefunden.",
+    "status": "complete",
+    "approvals": [],
+    "conversation_id": "01a29df2-d4c8-703e-b8ce-53e90ba33671",
+    "messages_used": 1,
+    "messages_remaining": 9,
+    "max_messages": 10
+   }
+  }
+ ]
+}

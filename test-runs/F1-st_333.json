@@ -1,0 +1,64 @@
+{
+ "conv": "01a29745-a0c8-7065-8978-1bd1a03389a9",
+ "session": "01a29745-a0d0-701e-a57c-44be91beb217",
+ "log": [
+  {
+   "cmd": "menu",
+   "arg": "f1:bb_st_333:delivery_status",
+   "status": 201,
+   "body": {
+    "session_id": "01a29745-a0d0-701e-a57c-44be91beb217",
+    "conversation_id": "01a29745-a0c8-7065-8978-1bd1a03389a9",
+    "flow_key": "f1",
+    "order_number": "bb_st_333",
+    "current_node": "D2",
+    "entry_point": "help_menu_status",
+    "end_state": "ai_resolved",
+    "can_go_back": false,
+    "awaiting": null,
+    "answers": [],
+    "context": {
+     "ticket_number": null,
+     "order_status": "cancelled",
+     "has_return": false
+    },
+    "node": {
+     "type": "status",
+     "lead": null,
+     "text": "Your order is being prepared and will ship soon. As soon as it's on its way, you'll get an email with tracking \ud83d\udce6",
+     "variant": "delivery",
+     "order": {
+      "order_number": "bb_st_333",
+      "status": "cancelled",
+      "order_date": "2026-12-14 09:13:40",
+      "created_at": "2026-12-14 09:13:40",
+      "shipping_country": "DE",
+      "country": "DE",
+      "total": 19.9,
+      "currency": "EUR",
+      "open_item_ids": [],
+      "items": [
+       {
+        "id": null,
+        "name": "Status sample: Delivery deleted",
+        "sku": "STATUS-DEMO",
+        "quantity": 1,
+        "status": "cancelled"
+       }
+      ],
+      "tracking": null,
+      "has_return": false,
+      "tracking_url": null
+     },
+     "return": [],
+     "choices": [],
+     "ask_question_instead": true,
+     "self_service": true,
+     "ended": true,
+     "end_state": "ai_resolved"
+    }
+   }
+  }
+ ],
+ "ended": true
+}

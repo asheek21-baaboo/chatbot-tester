@@ -1,0 +1,45 @@
+{
+ "conv": "01a29dfb-0ce0-70fa-9c86-a0e27b859a83",
+ "session": "01a29dfb-0ce5-7399-85c6-312fc25daf97",
+ "log": [
+  {
+   "cmd": "menu",
+   "arg": "f2:bb_del_1:return",
+   "status": 201,
+   "body": {
+    "session_id": "01a29dfb-0ce5-7399-85c6-312fc25daf97",
+    "conversation_id": "01a29dfb-0ce0-70fa-9c86-a0e27b859a83",
+    "flow_key": "f2",
+    "order_number": "bb_del_1",
+    "current_node": "R1",
+    "entry_point": "help_menu",
+    "end_state": null,
+    "can_go_back": false,
+    "awaiting": null,
+    "answers": [],
+    "context": {
+     "ticket_number": null,
+     "order_status": "delivered",
+     "has_return": false
+    },
+    "node": {
+     "type": "form",
+     "text": "Which items would you like to return?",
+     "fields": [],
+     "items": [
+      {
+       "id": "DEL-1",
+       "name": "Delivered: Omega oil",
+       "quantity": 1,
+       "locked": false
+      }
+     ],
+     "select_all": true,
+     "ask_question_instead": true
+    }
+   }
+  }
+ ],
+ "lang": "en",
+ "ended": false
+}

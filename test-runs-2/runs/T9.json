@@ -1,0 +1,46 @@
+{
+ "conv": "01a29df2-8742-738c-a785-873ca4dc05d1",
+ "session": "01a29df2-874a-7211-bfc6-01c6063696ca",
+ "log": [
+  {
+   "cmd": "say",
+   "arg": "Wo ist meine Bestellung bb_d2?",
+   "status": 200,
+   "body": {
+    "reply": "",
+    "status": "complete",
+    "approvals": [],
+    "conversation_id": "01a29df2-8742-738c-a785-873ca4dc05d1",
+    "messages_used": 1,
+    "messages_remaining": 9,
+    "max_messages": 10,
+    "support": {
+     "session_id": "01a29df2-874a-7211-bfc6-01c6063696ca",
+     "conversation_id": "01a29df2-8742-738c-a785-873ca4dc05d1",
+     "flow_key": "f1",
+     "order_number": "bb_d2",
+     "current_node": "D10",
+     "entry_point": "chat",
+     "end_state": "agent",
+     "can_go_back": false,
+     "awaiting": null,
+     "answers": [],
+     "context": {
+      "ticket_number": "983938",
+      "order_status": "processing",
+      "has_return": false
+     },
+     "node": {
+      "type": "action",
+      "busy": true,
+      "action": "task",
+      "text": "Sorry, das dauert gerade l\u00e4nger als sonst! Wir kl\u00e4ren das mit unserem Lager und melden uns innerhalb von 24 Stunden per Mail bei dir.",
+      "ended": true,
+      "end_state": "agent"
+     }
+    }
+   }
+  }
+ ],
+ "ended": true
+}

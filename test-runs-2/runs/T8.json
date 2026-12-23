@@ -1,0 +1,46 @@
+{
+ "conv": "01a29df2-3e3e-72b2-9d96-d445df919966",
+ "session": "01a29df2-3e46-70f9-b8c0-5ab9944a6640",
+ "log": [
+  {
+   "cmd": "say",
+   "arg": "Where is my order bb_d10?",
+   "status": 200,
+   "body": {
+    "reply": "",
+    "status": "complete",
+    "approvals": [],
+    "conversation_id": "01a29df2-3e3e-72b2-9d96-d445df919966",
+    "messages_used": 1,
+    "messages_remaining": 9,
+    "max_messages": 10,
+    "support": {
+     "session_id": "01a29df2-3e46-70f9-b8c0-5ab9944a6640",
+     "conversation_id": "01a29df2-3e3e-72b2-9d96-d445df919966",
+     "flow_key": "f1",
+     "order_number": "bb_d10",
+     "current_node": "D10",
+     "entry_point": "chat",
+     "end_state": "agent",
+     "can_go_back": false,
+     "awaiting": null,
+     "answers": [],
+     "context": {
+      "ticket_number": "983937",
+      "order_status": "at_lse",
+      "has_return": false
+     },
+     "node": {
+      "type": "action",
+      "busy": true,
+      "action": "task",
+      "text": "Sorry, this is taking longer than usual! We're checking with our warehouse and will get back to you by email within 24 hours.",
+      "ended": true,
+      "end_state": "agent"
+     }
+    }
+   }
+  }
+ ],
+ "ended": true
+}

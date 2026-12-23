@@ -1,0 +1,45 @@
+{
+ "conv": "01a29df1-e71d-7055-9b78-e485b7a10604",
+ "session": null,
+ "log": [
+  {
+   "cmd": "say",
+   "arg": "cancel my subscription",
+   "status": 200,
+   "body": {
+    "reply": "Which order is this about? Pick one below or type the order number.",
+    "status": "complete",
+    "approvals": [],
+    "conversation_id": "01a29df1-e71d-7055-9b78-e485b7a10604",
+    "messages_used": 1,
+    "messages_remaining": 9,
+    "max_messages": 10,
+    "support_picker": {
+     "flow": "f3",
+     "orders": [
+      {
+       "order_number": "bb_d2",
+       "label": "#bb_d2 \u00b7 16.12.2026"
+      },
+      {
+       "order_number": "bb_d3",
+       "label": "#bb_d3 \u00b7 15.12.2026"
+      },
+      {
+       "order_number": "bb_d4",
+       "label": "#bb_d4 \u00b7 14.12.2026"
+      },
+      {
+       "order_number": "bb_st_1",
+       "label": "#bb_st_1 \u00b7 14.12.2026"
+      },
+      {
+       "order_number": "bb_st_5",
+       "label": "#bb_st_5 \u00b7 14.12.2026"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "conv": "01a29e00-1bb0-7058-9171-b45cf39a4a98",
+ "session": null,
+ "log": [
+  {
+   "cmd": "say",
+   "arg": "I'd like to cancel my subscription please",
+   "status": 200,
+   "body": {
+    "reply": "Which order is this about? Pick one below or type the order number.",
+    "status": "complete",
+    "approvals": [],
+    "conversation_id": "01a29e00-1bb0-7058-9171-b45cf39a4a98",
+    "messages_used": 1,
+    "messages_remaining": 9,
+    "max_messages": 10,
+    "support_picker": {
+     "flow": "f3",
+     "orders": [
+      {
+       "order_number": "bb_d2",
+       "label": "#bb_d2 \u00b7 16.12.2026"
+      },
+      {
+       "order_number": "bb_d3",
+       "label": "#bb_d3 \u00b7 15.12.2026"
+      },
+      {
+       "order_number": "bb_d4",
+       "label": "#bb_d4 \u00b7 14.12.2026"
+      },
+      {
+       "order_number": "bb_st_1",
+       "label": "#bb_st_1 \u00b7 14.12.2026"
+      },
+      {
+       "order_number": "bb_st_5",
+       "label": "#bb_st_5 \u00b7 14.12.2026"
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "lang": "en"
+}

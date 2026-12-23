@@ -1,0 +1,77 @@
+{
+ "conv": "01a29747-ec38-712d-8da0-f667af1b2777",
+ "session": "01a29747-ec41-71d3-884f-e41ec27f2605",
+ "log": [
+  {
+   "cmd": "menu",
+   "arg": "f3:bb_d3:cancellation",
+   "status": 201,
+   "body": {
+    "session_id": "01a29747-ec41-71d3-884f-e41ec27f2605",
+    "conversation_id": "01a29747-ec38-712d-8da0-f667af1b2777",
+    "flow_key": "f3",
+    "order_number": "bb_d3",
+    "current_node": "S1",
+    "entry_point": "help_menu",
+    "end_state": null,
+    "can_go_back": false,
+    "awaiting": null,
+    "answers": [],
+    "context": {
+     "ticket_number": null,
+     "order_status": "shipped",
+     "has_return": false
+    },
+    "node": {
+     "type": "choice",
+     "text": "Do you want to cancel order #bb_d3 (1 items, \u20ac19.9)?",
+     "choices": [
+      {
+       "id": "yes",
+       "label": "Yes, cancel"
+      },
+      {
+       "id": "no",
+       "label": "No"
+      }
+     ],
+     "store_as": "cancel_confirm",
+     "ask_question_instead": true
+    }
+   }
+  },
+  {
+   "cmd": "choice",
+   "arg": "yes",
+   "status": 200,
+   "body": {
+    "session_id": "01a29747-ec41-71d3-884f-e41ec27f2605",
+    "conversation_id": "01a29747-ec38-712d-8da0-f667af1b2777",
+    "flow_key": "f3",
+    "order_number": "bb_d3",
+    "current_node": "S4",
+    "entry_point": "help_menu",
+    "end_state": "ai_resolved",
+    "can_go_back": true,
+    "awaiting": null,
+    "answers": {
+     "cancel_confirm": "yes"
+    },
+    "context": {
+     "ticket_number": null,
+     "order_status": "shipped",
+     "has_return": false
+    },
+    "node": {
+     "type": "message",
+     "text": "We couldn't cancel your order anymore because it's already on its way. You can refuse the parcel on delivery \u2013 we'll refund you once it's back with us.",
+     "ask_question_instead": false,
+     "can_continue": true,
+     "ended": true,
+     "end_state": "ai_resolved"
+    }
+   }
+  }
+ ],
+ "ended": true
+}
